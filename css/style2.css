@@ -1,0 +1,169 @@
+body {
+    color: #1f2232;
+    font-family: "Franklin Gothic Medium", sans serif;
+    background-color: #dedede;
+    font-size: 1.2em;
+}
+
+.ui {
+    font-family: "Franklin Gothic Medium", sans serif;
+}
+
+.ui.menu {
+    font-size: 1.5em;
+    background-color: #ef376f;
+}
+
+.ui.menu .item {
+    font-family: "Franklin Gothic Medium", sans serif;
+    font-size: 0.7em;
+    background-color: #ef376f;
+    color: #1f2232;
+
+}
+
+.ui.menu .header.item {
+    font-size: 1.5em;
+}
+
+.ui.menu .active.item {
+    background-color: #e31b58;
+    color: #1f2232;
+}
+
+.ui.stackable.menu .item:hover {
+    background-color: #fc4d82;
+    color: #1f2232;
+
+}
+
+.ui.block.header {
+    margin: 2% auto;
+    width: 94%;
+    padding: 2%;
+    font-size: 1.8em;
+    background-color: #00a896;
+    color: #1f2232;
+}
+
+.ui.dividing.header {
+    width: 92%;
+    margin: 2% auto;
+    font-size: 1.5em;
+}
+
+.ui.attached.segment {
+    font-size: 1.6em;
+}
+
+.ui.attached.header {
+    font-size: 3em;
+}
+
+h3 {
+    font-family: "Franklin Gothic Medium", sans serif;
+    margin: 2% 4% 1% 4%;
+    color: #1f2232;
+    font-size: 1.6em;
+}
+
+blockquote {
+    font-size: 1.5em;
+    font-style: italic; 
+    padding:2% 5%;
+    color: white;
+    background-color: rgba(31, 34, 50, 0.72);
+    line-height: 1.5; 
+}
+
+p {
+    font-size: 1.5em;
+}
+
+
+.single {
+    height: 300px;
+}
+
+.form-row {
+    display: flex;
+}
+
+.form-row > label {
+    flex: 0 1 20%;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 1.5% 0%;
+}
+
+form input, form select {
+    flex: 1;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border-radius: 4px;
+}
+
+form {
+    margin: 2% 10%;
+    padding: 2%;
+    background-color: white;
+    border-radius: 4px;
+}
+
+input {
+    border: none;
+    background-color: #f2f1f1;
+    border-bottom: 3px solid #ef376f;
+    margin: 1% 0%;
+}
+
+textarea {
+    resize: none;
+    margin: 1%;
+    width: 90%;
+    border: 3px solid #ef376f;
+    border-radius: 4px;
+    background-color: #f2f1f1;
+    padding: 1% 0 0 1%;
+}
+
+select {
+    margin: 1%;
+    background-color: #f2f1f1;
+    border: 3px solid #ef376f;
+}
+
+button {
+    background-color: #ef376f;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    padding: 1%;
+    margin: 2% 1%;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e31b58;
+}
+
+fieldset {
+    margin: 1%;
+    line-height: 2.5em;
+    border: 3px solid #ef376f;
+    border-radius: 4px;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+fieldset input {
+    margin: 0.5%;
+}
+
+#process {
+    margin: 20%;
+    font-size: 3em;
+}

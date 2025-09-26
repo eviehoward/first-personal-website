@@ -1,0 +1,433 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+
+
+body {
+    font-family: "Franklin Gothic Medium", sans serif;
+    background-color: #dedede;
+    line-height: 1.5;
+}
+
+#legobg {
+    background-color: #dedede;
+    background-image: url("../images/legospaceman.webp");
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+    margin: 2% 0%;
+    padding: 1%;
+}
+
+#interestsbg {
+    background-color: #dedede;
+    background-image: url("../images/minecraftbg.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: #ef376f;
+    padding: 1% 5%;
+    color: #1f2232;
+    font-size: 1.5em;
+    margin: 0%;
+}
+
+nav {
+    display: flex;
+    flex: 2;
+    background-color: #ef376f;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navdiv {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+a {
+    color: #008b8b;
+    text-decoration-style: dotted;
+}
+
+a:hover,
+a:active {
+    color: crimson;
+}
+
+a:visited {
+    color: #005555;
+}
+
+nav a {
+    background-color: #ef376f;
+    text-align: center;
+    margin: 0%;
+    color: #1f2232;
+    padding: 5% 3% 5% 3%;
+    text-decoration-style: none;
+}
+
+nav a:hover {
+    color: #901634;
+    background-color: #e02d57;
+}
+
+h1 {
+    padding: 0.2em 0 0 0;
+}
+
+h2 {
+    margin: 2% auto;
+    width: 94%;
+    padding: 2%;
+    text-align: left;
+    font-size: 1.8em;
+    background-color: #00a896;
+    color: #1f2232;
+}
+
+h3 {
+    margin: 2% 4% 1% 4%;
+    color: #1f2232;
+    font-size: 1.6em;
+    clear: both;
+}
+
+h4 {
+    margin: 2%;
+    color: #00a896;
+    font-size: 1.5em;
+}
+
+p {
+    background-color: white;
+    clear: both;
+    width: 90%;
+    padding: 2%;
+    margin: auto;
+    color: #1f2232;
+    font-size: 1.2em;
+}
+
+.format {
+    clear: both;
+}
+
+table {
+    background-color: aliceblue;
+    float: left;
+    width: 40%;
+    margin: 3%;
+    text-align: center;
+}
+
+table,
+th,
+td {
+    border: solid #00a896 2px;
+    border-collapse: collapse;
+}
+
+tr:nth-of-type(even) {
+    background-color: #c3efea;
+}
+
+th {
+    background-color: #00a896;
+    color: white;
+}
+
+tr:hover {
+    background-color: #93cbff;
+}
+
+
+
+figure img {
+    width: 100%;
+}
+
+figure {
+    width: 20%;
+    padding: 2% 2% 5% 2%;
+    background-color: white;
+    margin: 5%;
+    flex: 1 1 10%;
+}
+
+figure:hover {
+    outline: dashed 4px #ef376f;
+}
+
+figcaption {
+    text-align: center;
+}
+
+#family {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: normal;
+}
+
+#family figure {
+    flex: 0 0 150px;
+    margin: 10px auto;
+    font-size: 1.3em;
+    padding: 2%
+}
+
+#family .landscape {
+    flex: 0 0 250px;
+}
+
+#friendstable {
+    float: right;
+    margin: auto 1%;
+}
+
+#friendsp {
+    float: left;
+    width: 50%;
+    margin: 0% 2% 2% 2%; 
+}
+
+#dyediv{
+    background-color: white;
+    color: #1f2232;
+    margin: 3%;
+    padding: 2%;
+}
+
+#dyediv img {
+    width: 250px;
+    flex: 0 0 150px;
+    height: fit-content;
+}
+
+#dyediv ul {
+    width: 50%;
+    flex: 3 3 20%;
+    font-size: 1.2em;
+    list-style-position: inside;
+    padding: 2%;
+}
+
+#dyeflex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#petsdiv {
+    display: flex;
+}
+
+#petsdiv img{
+    width: 250px;
+    height: fit-content;
+    flex: 1;
+    margin: 0% 4%;
+
+}
+
+article{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+}
+
+#interestsbg h3 {
+    background-color: #3cbeb0;
+    padding: 1%;
+    margin: 4% 2% 1% 2%;
+}
+
+#music {
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    padding: 2%;
+}
+
+#music p {
+    width: 100%;
+    padding: 2% 0%;
+}
+#music ol {
+    list-style-position: inside;
+    color: #1f2232;
+    font-size: 1.4em;
+}
+
+#games {
+    width: 90%;
+    margin: 1% 5%;
+    font-size: 1.3em;
+}
+
+#games td{
+    padding: 2%;
+}
+
+#console {
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    padding: 2%;
+    display: flex;
+    font-size: 1.1em;
+   
+}
+
+#console img {
+    width: 250px;
+    height: fit-content;
+    flex: 1;
+    margin: auto;
+}
+
+#lego {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+blockquote {
+    flex: 3;
+    width: 50%;
+    margin: 4%;
+    font-size: 1.4em;
+    font-style: italic; 
+    align-content: center;
+    padding:2% 5%;
+    color: white;
+    background-color: rgba(31, 34, 50, 0.72);
+}
+
+#legologo {
+    flex: 1;
+    width: 100px;
+    margin: 3%;
+    height: fit-content;
+}
+
+#albums, #releases {
+    font-family: Impact, fantasy;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#albums figure {
+    flex: 0 0 300px;
+    margin: 10px auto;
+    padding: 2%;
+    font-size: 1.5em;
+}
+
+span {
+    font-size: 0.8em;
+    font-style: italic;
+    color: dimgrey;
+}
+
+#artist {
+    background-image: url(../images/thedeep.webp);
+    background-color: darkgray;
+    background-size: cover;
+    background-position: center;
+    font-size: 10em;
+    text-align: center;
+    color: #ce876c;
+    padding:10%;
+    text-shadow: 1px 1px 20px #4a2213;
+}
+
+#releases figure {
+    flex: 0 0 250px;
+    margin: 10px auto;
+    font-size: 1.5em;
+    padding: 2%
+}
+
+#watch {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.watchdiv {
+    flex: 0 0 250px;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.watchdiv h3 {
+    background-color: darkgray;
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    color: white;
+    text-align: center;
+    text-shadow: 3px 1px 20px #000000;
+    font-size: 1.8em;
+}
+
+#youtube {
+    background-image: url(../images/mandy.webp);   
+}
+
+#tv {
+    background-image: url(../images/derrygirls.jpg);
+}
+
+#film {
+    background-image: url(../images/parasite.webp);
+    padding: 65px;
+}
+
+footer {
+    clear: both;
+    padding: 2%;
+    background-color: #ef376f;
+    margin-top: 2%;
+    display: flex;
+    align-content: space-between;
+}
+
+footer p {
+    background-color: #ef376f;
+    font-size: 0.7em;
+    padding: 5% 0% 0% 0%;
+    margin: 0%;
+    width: fit-content;
+}
+
+
+footer h4 {
+    color: #1f2232;
+
+}
+
+footer ul {
+    color: #1f2232;
+    font-size: 0.9em;
+    list-style-position: inside;
+    list-style-image: url(../images/bulletpoint.png);
+}
+
+
+
